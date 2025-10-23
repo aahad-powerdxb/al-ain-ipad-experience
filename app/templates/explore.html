@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/explore.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+    <h1>{{ title }}</h1>
+</div>
+
+<div class="explore-buttons-grid">
+    
+    {# Check if the exploration data object exists and has buttons #}
+    {% if explore_data and explore_data.buttons.count() > 0 %}
+        
+        {% for button in explore_data.buttons %}
+            {# 
+               CRITICAL: Use an <a> tag styled as a button. 
+               The link points to the parent's URL (explore_data.url_for_link)
+               and passes the button's unique data as query parameters.
+            #}
+            <a href="{{ url_for(explore_data.url_for_link,
+                                forwarded_category=explore_data.category,
+                                button_name=button.name, 
+                                button_content=button.content,
+                                image_path=button.image_url) }}" 
+               class="explore-button
+                    {% if loop.last and loop.length % 2 != 0 %}
+                        centered-last
+                    {% endif %}
+                ">
+
+                <div class="explore-button-text">
+                  {{ button.name }} 
+                </div>
+
+            </a>
+        {% endfor %}
+
+    {% else %}
+        <p>No exploration buttons found for this category.</p>
+        <p>Go back to the <a href="{{ url_for('main.alain') }}">Al Ain Region page</a>.</p>
+    {% endif %}
+
+</div>
+
+<a href="{{ url_for('main.alain') }}">back</a>
+
+{% endblock %}

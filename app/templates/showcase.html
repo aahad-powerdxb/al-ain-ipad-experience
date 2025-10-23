@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/showcase.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+  <h1>{{ name }}</h1>
+</div>
+
+<div class="content">
+  <p>{{ content }}</p>
+  
+  <img src="{{ url_for('static', filename='image/'+image_path ) }}" alt="{{ image_path }}">
+</div>
+
+<a href="{{ url_for('main.explore', category=forwarded_category) }}">back</a>
+
+{% endblock %}

@@ -1,0 +1,32 @@
+Folder PATH listing for volume Blade 15 SSD
+Volume serial number is FC6F-F184
+C:.
+�   .env.example
+�   config.py
+�   docker-compose.yml
+�   Dockerfile
+�   folder_structure.txt
+�   Procfile
+�   README.md
+�   requirements.txt
+�   run.py
+�   wsgi.py
+�   
++---app
+�   �   extensions.py
+�   �   __init__.py
+�   �   
+�   +---api
+�   �       routes.py
+�   �       __init__.py
+�   �       
+�   +---main
+�   �       routes.py
+�   �       __init__.py
+�   �       
+�   +---static
+�   �   +---css
+�   �           index.css
+�   �           
+�   +---templates
+�           index.html

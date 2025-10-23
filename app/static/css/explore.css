@@ -1,0 +1,59 @@
+.page-header {
+    margin-top: 10vh;
+    text-align: center;
+    max-width: 70vw;
+}
+
+.explore-buttons-grid{
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    width: 25rem;
+    height: 25rem;
+
+    margin-top: 10vh;
+    justify-content: center;
+
+    gap: 1rem;
+}
+
+/* New style to center the last odd button */
+.explore-buttons-grid .centered-last {
+    grid-column: 1 / span 2; 
+
+    justify-self: center;
+
+    width: 50%;
+}
+
+.explore-button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    color: inherit;
+
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+    width: auto;
+    height: auto;
+    
+    /* margin: 0.2rem; */
+}
+
+.explore-button-text {
+    font-size: 1.2rem;
+    color: #333;
+    text-align: center;
+
+    text-align: center;
+    font-size: medium;
+
+    padding: 0.5rem;
+}

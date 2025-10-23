@@ -1,0 +1,66 @@
+# .gitignore for Flask Projects
+
+# --------------------
+# 1. Python Environment
+# --------------------
+# Ignore virtual environment folders
+venv/
+.venv/
+env/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# --------------------
+# 2. Dependencies and Distribution
+# --------------------
+# Installer files
+*.egg
+*.whl
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# --------------------
+# 3. Environment/Configuration
+# --------------------
+# Ignore actual secret/database credentials file
+.env
+.flaskenv
+
+# --------------------
+# 4. Database Files
+# --------------------
+# Ignore the default SQLite database file
+data.sqlite
+*.db
+
+# --------------------
+# 5. Flask/IDE Specifics
+# --------------------
+# Flask session files (if used)
+.flask_session/
+
+# Flask-Admin/uploads (if used later)
+/app/static/uploads/
+
+# Jupyter/VS Code/IDE files
+.vscode/
+.idea/
+.ipynb_checkpoints
+
+# --------------------
+# 6. Flask-Migrate/Alembic
+# --------------------
+# Ignore the generated migration scripts, but NOT the 'versions' folder itself
+# Rationale: The specific files are machine-generated, but the 'versions' folder
+# and env.py structure are necessary for project setup.
+
+# Ignore any database backups created during complex migrations
+# (Though generally not automatically generated, good practice if you manually back up)
+*.bak

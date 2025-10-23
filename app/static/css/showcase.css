@@ -1,0 +1,14 @@
+.page-header {
+    margin-top: 10vh;
+    text-align: center;
+    max-width: 70vw;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+
+    margin-top: 10vh;
+}

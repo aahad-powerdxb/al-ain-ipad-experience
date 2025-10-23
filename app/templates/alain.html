@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/alain.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>{{ title }}</h1>
+  <p class="description">{{ description }}</p>
+</div>
+
+<div class="main-buttons-container">
+  <a class="main-button" href="{{ url_for('main.explore', category='culture-heritage') }}">
+    <div class="main-button-text">
+      Culture & Heritage
+    </div>
+  </a>
+
+  <a class="main-button" href="{{ url_for('main.explore', category='adventure-family') }}">
+    <div class="main-button-text">
+      Adventure & Family Experience
+    </div>
+  </a>
+
+  <a class="main-button" href="{{ url_for('main.explore', category='wellness-wellbeing') }}">
+    <div class="main-button-text">
+      Wellness & Wellbeing
+    </div>
+  </a>
+
+  <a class="main-button" href="{{ url_for('main.explore', category='hotels') }}">
+    <div class="main-button-text">
+      Hotels
+    </div>
+  </a>
+</div>
+{% endblock %}
